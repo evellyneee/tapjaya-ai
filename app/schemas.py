@@ -41,5 +41,6 @@ class RecommendedProduct(BaseModel):
 # Response API rekomendasi
 class RecommendationResponse(BaseModel):
     success: bool
+    
     total: int
     recommendations: list[RecommendedProduct]
